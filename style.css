@@ -1,0 +1,94 @@
+/* 2音まで（ノート表示）用 */
+.light {
+  color: #999999; /* 薄いグレー */
+  font-size: 24px;
+}
+
+/* 3音以上（コード表示）用 */
+.bold {
+  color: #222222; /* 濃いグレー（ほぼ黒） */
+  font-weight: bold;
+  font-size: 28px;
+}
+
+#debug {
+  display: none;
+}
+
+
+.quicksand-uniquifier {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+  padding-top: 60px; /* ヘッダー分の余白を追加 */
+}
+
+
+ #chord {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 500px;        /* お好みで調整可能 */
+  max-width: 90vw;     /* 画面幅に収まるように */
+  font-size: 96px;
+  z-index: 101;
+  opacity: 0;
+  animation: fade-in 1s ease-out forwards;
+   text-shadow: #0000003b 0 0 30px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 100;
+  text-align: center;
+  padding: 16px 0 8px 0;
+  transform: translateY(40px);
+  opacity: 0;
+  animation: header-slide-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes header-slide-in {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+ #midi {
+  position: fixed;
+  left: 50%;
+  top: calc(50% + 80px); /* chordの下に配置（64px+余白16px） */
+  transform: translateX(-50%);
+  text-align: center;
+  min-width: 200px;
+  font-size: 24px;
+  z-index: 100;
+  text-shadow: #0000004b 0 0 20px;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+

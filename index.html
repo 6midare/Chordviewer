@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>MIDI chord Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Quicksand:wght@300..700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <h1 class="header"> chord Viewer</h1>
+  <pre id="debug" style="font-size: 0.8em; background: #222; color: #0f0; padding: 10px;"></pre>
+
+  <select id="midiSelect"></select>
+  <div id="chord" class="code-display faint"></div>
+  <div id="midi" class="midi-input"></div>
+  <pre id="log"></pre>
+  <pre id="midiNotes"></pre>
+
+
+
+  <pre id="log"></pre>
+
+  <!-- 外部JS読み込み -->
+  <script src="midi.js"></script>
+
+</body>
+
+</html>
